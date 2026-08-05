@@ -1,1 +1,2 @@
+Hesap makinesindeki işlemlerde 4 hata tespit edildi ve düzeltildi. Çıkarma ve çarpmada yanlış işaret kullanımı vardı, düzeltildi. Bölme işleminin sonucunun beklenen çıktı türüne uygun çalışması sağlandı. Ortalama hesabında ise ondalıklı bölme kullanarak hesabın doğru sonucu hesaplandı.
 # github-pratik
